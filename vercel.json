@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "pages/api/generate.js": {
+      "maxDuration": 120
+    },
+    "pages/api/dna.js": {
+      "maxDuration": 60
+    },
+    "pages/api/status.js": {
+      "maxDuration": 30
+    }
+  }
+}
